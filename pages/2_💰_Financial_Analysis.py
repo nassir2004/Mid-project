@@ -15,10 +15,10 @@ def load_data():
     
     # لو إنت جوه فولدر pages، اخرج خطوة لورا وهات الملف
     if "pages" in current_dir:
-        file_path = os.path.join(current_dir, "..", "cleaned_df.csv")
+        file_path = os.path.join(current_dir, "..", "Cleaned_df.csv")
     else:
         # لو إنت برا (في Home.py)، هات الملف من جنبك علطول
-        file_path = os.path.join(current_dir, "cleaned_df.csv")
+        file_path = os.path.join(current_dir, "Cleaned_df.csv")
         
     return pd.read_csv(file_path)
 
